@@ -15,7 +15,7 @@ cada uma com resposta e explicação educativa.
 https://enzomoulin.github.io/sera-golpe/evidencias/
 
 ## Demonstração
-![Tela inicial do quiz](demo.png)
+[![Trecho do quiz em funcionamento: a tela inicial, a Situação 1 aberta e o retorno de resposta correta](demo.gif)](https://enzomoulin.github.io/sera-golpe/)
 
 ## Recursos
 - Tela de início com explicação do teste
@@ -44,7 +44,8 @@ Ou abra `index.html` direto no navegador.
 ├── index.html   # estrutura + metadados (SEO/OG) + acessibilidade
 ├── styles.css   # design system (tokens, componentes, responsivo)
 ├── app.js       # dados do quiz + lógica de pontuação/progresso
-├── demo.png     # captura da tela inicial
+├── demo.gif     # trecho do quiz em funcionamento, usado no README
+├── demo.png     # captura da tela inicial, citada no dossiê
 ├── evidencias/  # documentos da AE3, sem interferir no produto
 │   ├── index.html                      # página que reúne documentos e vídeo
 │   ├── 01-sintese-ae3.pdf              # síntese da experiência (5 páginas)
